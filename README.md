@@ -25,7 +25,7 @@
   <br><br><br>
 
   <h3>📫 Connect with me</h3>
-  <a href="https://linkedin.com/in/arshia-arab-behjat-7a967b317/" target="_blank">
+  <a href="https://www.linkedin.com/in/arshia-arab-behjat-7a967b317/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
   </a>
   <a href="https://t.me/arshix_ab" target="_blank">
