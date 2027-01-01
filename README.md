@@ -2,7 +2,7 @@
 
 I study **Computer Engineering at Sharif University of Technology**. I build games and learning tools, and I enjoy working on the systems underneath them, from CPU design to operating systems.
 
-I'm an undergraduate teaching assistant for **Artificial Intelligence**, **Linear Algebra**, and **Automata & Formal Languages**. I'm open to research internships and collaborations.
+
 
 ## Research interests
 
